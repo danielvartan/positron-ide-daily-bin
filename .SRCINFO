@@ -1,6 +1,6 @@
 pkgbase = positron-ide-daily-bin
 	pkgdesc = A next-generation data science IDE. Positron is an extensible, polyglot tool for writing code and exploring data in Python, R, and other languages.
-	pkgver = 2026.12.0.35
+	pkgver = 2027.01.0.123
 	pkgrel = 1
 	url = https://github.com/posit-dev/positron
 	arch = x86_64
@@ -35,9 +35,9 @@ pkgbase = positron-ide-daily-bin
 	conflicts = positron-bin
 	conflicts = positron-ide-devel-bin
 	options = !debug
-	source_x86_64 = https://cdn.posit.co/positron/dailies/deb/x86_64/Positron-2026.12.0-35-x64.deb
-	sha256sums_x86_64 = 50d425cdecd21baedd604012fd6a19f17f6f517cb35c4804bd8964bd3fd664e0
-	source_aarch64 = https://cdn.posit.co/positron/dailies/deb/arm64/Positron-2026.12.0-35-arm64.deb
-	sha256sums_aarch64 = 7fc422a4c8b4b25916295d7a03b901f29e5a691a5f490e62c02553080e7162a5
+	source_x86_64 = https://cdn.posit.co/positron/dailies/deb/x86_64/Positron-2027.01.0-123-x64.deb
+	sha256sums_x86_64 = b08124bdf9853569c6fb66d8aa4430a0b598683da98486549890b71a92251fc3
+	source_aarch64 = https://cdn.posit.co/positron/dailies/deb/arm64/Positron-2027.01.0-123-arm64.deb
+	sha256sums_aarch64 = 5b4063d2d6dc92d40e3bf05832450c8a4d2d3de436043cf427b32ad2303a3eac
 
 pkgname = positron-ide-daily-bin
