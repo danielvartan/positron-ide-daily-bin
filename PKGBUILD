@@ -2,8 +2,8 @@
 
 pkgname=positron-ide-daily-bin
 _pkgname=positron-ide
-pkgver=2026.12.0.35
-pkgver_url=2026.12.0-35
+pkgver=2027.01.0.131
+pkgver_url=2027.01.0-131
 pkgrel=1
 pkgdesc="A next-generation data science IDE. Positron is an extensible, polyglot tool for writing code and exploring data in Python, R, and other languages."
 arch=('x86_64' 'aarch64')
@@ -60,8 +60,8 @@ provides=("positron")
 conflicts=("positron-bin" "positron-ide-devel-bin")
 source_x86_64=("${posit_url}/x86_64/Positron-${pkgver_url}-x64.deb")
 source_aarch64=("${posit_url}/arm64/Positron-${pkgver_url}-arm64.deb")
-sha256sums_x86_64=('50d425cdecd21baedd604012fd6a19f17f6f517cb35c4804bd8964bd3fd664e0')
-sha256sums_aarch64=('7fc422a4c8b4b25916295d7a03b901f29e5a691a5f490e62c02553080e7162a5')
+sha256sums_x86_64=('6f945726ba44fdeb0dbc58b32bc2cb2d73ccaf3d9d9366155016b80a17caeffd')
+sha256sums_aarch64=('ef3151baa71c4af1af63c4a1a773d06475b6056a42aa695e88f89621330085df')
 
 package(){
     shopt -s extglob
